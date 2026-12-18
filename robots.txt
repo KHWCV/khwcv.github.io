@@ -1,4 +1,5 @@
 User-agent: *
 Allow: /
+Disallow: /phd-guide/
 
 Sitemap: https://khwcv.github.io/sitemap.xml
