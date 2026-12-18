@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://paddy3434.github.io/sitemap.xml
