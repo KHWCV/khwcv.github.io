@@ -485,7 +485,7 @@
           <div id="chartRegion" class="bar-list"></div>
         </div>
         <div class="chart-box">
-          <div class="chart-title">按专业 / 研究方向分布</div>
+          <div class="chart-title">按学科申请优先级分布</div>
           <div id="chartMajor" class="bar-list"></div>
         </div>
       </div>
@@ -496,9 +496,10 @@
         <input id="searchInput" type="search" class="search-input"
                placeholder="搜索学校、博士专业、导师或关键词（如 Geomatic、Civil Engineering、Data Science、UCL、Brilakis、3DGS）..." />
         <select id="sortSelect" class="select-box" aria-label="排序方式">
+          <option value="priority" selected>按学科优先级排序（测绘遥感优先 → 纯CS靠后）</option>
           <option value="qs">按 QS 2027 排名排序</option>
           <option value="ielts">按雅思友好度排序</option>
-          <option value="track">按路线优先级排序</option>
+          <option value="track">按人脉路线优先级排序</option>
         </select>
         <select id="statusFilter" class="select-box" aria-label="按申请进度筛选">
           <option value="all">全部投递进度</option>
@@ -511,6 +512,10 @@
       </div>
 
       <div class="filter-rows">
+        <div class="filter-row">
+          <span class="filter-label">学科优先</span>
+          <div id="filterDegree" class="pill-group"></div>
+        </div>
         <div class="filter-row">
           <span class="filter-label">雅思门槛</span>
           <div id="filterIelts" class="pill-group"></div>
@@ -1117,15 +1122,31 @@
 
     const state = {
       search: "",
+      degree: "all",
       ielts: "all",
       track: "all",
       region: "all",
       major: "all",
       status: "all",
       favOnly: false,
-      sort: "qs",
+      sort: "priority",
       view: "cards"
     };
+
+    const DEGREE_MAP = {
+      ucl: "geo", eth: "geo", nus_cde: "geo", epfl: "geo", tum: "geo",
+      tudelft: "geo", kuleuven: "geo", kth: "geo", polimi: "geo", uzh: "geo",
+      purdue: "geo", kit: "geo", aalto: "geo", wur: "geo", tuwien: "geo",
+      ntu_cee: "civil", umich: "civil", cmu: "civil", uiuc: "civil", gatech: "civil", mcgill: "civil",
+      imperial: "cs", cambridge: "cs", nus_soc: "cs", ntu: "cs", uoft: "cs",
+      ipparis: "cs", ubc: "cs", uva: "cs", rwth: "cs", bath: "cs"
+    };
+    SCHOOLS.forEach(s => { s.degreeTier = DEGREE_MAP[s.id] || "cs"; });
+
+    const countGeo = SCHOOLS.filter(s => s.degreeTier === "geo").length;
+    const countCivil = SCHOOLS.filter(s => s.degreeTier === "civil").length;
+    const countCs = SCHOOLS.filter(s => s.degreeTier === "cs").length;
+    const countNonCs = countGeo + countCivil;
 
     const countNone = SCHOOLS.filter(s => s.ieltsTier === "none").length;
     const count65 = SCHOOLS.filter(s => s.ieltsTier === "6.5").length;
@@ -1135,6 +1156,14 @@
     const countNet = SCHOOLS.filter(s => s.track === "network").length;
     const countOpen = SCHOOLS.filter(s => s.track === "open").length;
     const countNetAll = countGold + countNet;
+
+    const DEGREE_OPTIONS = [
+      { value: "all", label: `全部学科 (${SCHOOLS.length})` },
+      { value: "geo", label: `🥇 测绘遥感/地信本专业 (${countGeo})` },
+      { value: "non_cs", label: `🥇+🥈 测绘+土木交叉稳妥池 (${countNonCs})` },
+      { value: "civil", label: `🥈 土木/建筑数字孪生 (${countCivil})` },
+      { value: "cs", label: `🥉 纯计算机/CS跨申·高难度 (${countCs})` }
+    ];
 
     const IELTS_OPTIONS = [
       { value: "all", label: "全部" },
@@ -1168,6 +1197,9 @@
     const STATUS_LIST = ["未开始", "已套磁", "已约面试", "已网申", "Offer"];
     const TRACK_ORDER = { gold: 1, network: 2, open: 3 };
     const IELTS_ORDER = { none: 1, "6.5": 2, "7.0": 3 };
+    const DEGREE_ORDER = { geo: 1, civil: 2, cs: 3 };
+    function degreeCls(d) { return d === "geo" ? "b-success" : d === "civil" ? "b-primary" : "b-muted"; }
+    function degreeTxt(d) { return d === "geo" ? "🥇 测绘遥感本专业" : d === "civil" ? "🥈 土木数字孪生" : "🥉 纯CS跨申·较难"; }
 
     document.getElementById("kpiTotal").textContent = `/ ${SCHOOLS.length} 所`;
     document.getElementById("kpiFriendly").textContent = countFriendly;
@@ -1213,6 +1245,8 @@
       const q = state.search.trim().toLowerCase();
       return SCHOOLS.filter(s => {
         if (state.favOnly && !favorites.has(s.id)) return false;
+        if (state.degree === "non_cs" && s.degreeTier === "cs") return false;
+        if (state.degree !== "all" && state.degree !== "non_cs" && s.degreeTier !== state.degree) return false;
         if (state.ielts === "friendly" && s.ieltsTier === "7.0") return false;
         if (state.ielts !== "all" && state.ielts !== "friendly" && s.ieltsTier !== state.ielts) return false;
         if (state.track === "network_all" && s.track === "open") return false;
@@ -1221,14 +1255,15 @@
         if (state.major !== "all" && !s.majors.includes(state.major)) return false;
         if (state.status !== "all" && getStatus(s.id) !== state.status) return false;
         if (q) {
-          const hay = [s.schoolEn, s.schoolCn, s.country, s.region, s.dept, s.phdProgram, s.advisors, s.email, s.connection, s.focus, s.fundingName, s.fundingAmount, s.ieltsShort, s.ieltsDetail, s.deadlineText, s.majors.join(" ")].join(" ").toLowerCase();
+          const hay = [s.schoolEn, s.schoolCn, s.country, s.region, s.dept, s.phdProgram, degreeTxt(s.degreeTier), s.advisors, s.email, s.connection, s.focus, s.fundingName, s.fundingAmount, s.ieltsShort, s.ieltsDetail, s.deadlineText, s.majors.join(" ")].join(" ").toLowerCase();
           if (!hay.includes(q)) return false;
         }
         return true;
       }).sort((a, b) => {
-        if (state.sort === "qs") return a.qs - b.qs || IELTS_ORDER[a.ieltsTier] - IELTS_ORDER[b.ieltsTier];
-        if (state.sort === "ielts") return IELTS_ORDER[a.ieltsTier] - IELTS_ORDER[b.ieltsTier] || a.qs - b.qs;
-        if (state.sort === "track") return TRACK_ORDER[a.track] - TRACK_ORDER[b.track] || a.qs - b.qs;
+        if (state.sort === "priority") return DEGREE_ORDER[a.degreeTier] - DEGREE_ORDER[b.degreeTier] || TRACK_ORDER[a.track] - TRACK_ORDER[b.track] || a.qs - b.qs;
+        if (state.sort === "qs") return a.qs - b.qs || DEGREE_ORDER[a.degreeTier] - DEGREE_ORDER[b.degreeTier];
+        if (state.sort === "ielts") return IELTS_ORDER[a.ieltsTier] - IELTS_ORDER[b.ieltsTier] || DEGREE_ORDER[a.degreeTier] - DEGREE_ORDER[b.degreeTier] || a.qs - b.qs;
+        if (state.sort === "track") return TRACK_ORDER[a.track] - TRACK_ORDER[b.track] || DEGREE_ORDER[a.degreeTier] - DEGREE_ORDER[b.degreeTier] || a.qs - b.qs;
         return a.qs - b.qs;
       });
     }
@@ -1277,10 +1312,11 @@
         key: r, label: r, count: SCHOOLS.filter(s => s.region === r).length, color: cols[i], active: state.region === r
       })), n, k => { state.region = state.region === k ? "all" : k; render(); });
 
-      const majs = ["点云与建筑重建", "3D视觉与大模型", "数字孪生与BIM", "城市遥感与GeoAI"];
-      renderBar("chartMajor", majs.map((m, i) => ({
-        key: m, label: m, count: SCHOOLS.filter(s => s.majors.includes(m)).length, color: cols[i], active: state.major === m
-      })), n, k => { state.major = state.major === k ? "all" : k; render(); });
+      renderBar("chartMajor", [
+        { key: "geo", label: "🥇 测绘遥感/地信本专业（首选）", count: countGeo, color: "var(--c2)", active: state.degree === "geo" },
+        { key: "civil", label: "🥈 土木/建筑数字孪生交叉", count: countCivil, color: "var(--c1)", active: state.degree === "civil" },
+        { key: "cs", label: "🥉 纯计算机/CS跨申（高难度）", count: countCs, color: "var(--c4)", active: state.degree === "cs" }
+      ], n, k => { state.degree = state.degree === k ? "all" : k; render(); });
     }
 
     function renderCards(list) {
@@ -1296,6 +1332,7 @@
               <div class="card-top">
                 <div class="card-badges">
                   <span class="badge b-qs">QS ${s.qsLabel}</span>
+                  <span class="badge ${degreeCls(s.degreeTier)}">${degreeTxt(s.degreeTier)}</span>
                   <span class="badge ${trackCls(s.track)}">${trackTxt(s.track)}</span>
                   <span class="badge ${ieltsCls(s.ieltsTier)}">${s.ieltsShort}</span>
                 </div>
@@ -1359,7 +1396,10 @@
                     <td><button type="button" class="fav-btn ${isFav ? "is-fav" : ""}" data-fav="${s.id}">${isFav ? "★" : "☆"}</button></td>
                     <td style="font-family:monospace;font-weight:700;white-space:nowrap;">${s.qsLabel}</td>
                     <td style="min-width:150px;"><strong>${s.schoolEn}</strong><div class="meta-muted">${s.schoolCn} · ${s.country}</div></td>
-                    <td style="min-width:190px;color:var(--primary);font-weight:600;">${s.phdProgram}</td>
+                    <td style="min-width:190px;">
+                      <span class="badge ${degreeCls(s.degreeTier)}" style="margin-bottom:4px;">${degreeTxt(s.degreeTier)}</span>
+                      <div style="color:var(--primary);font-weight:600;">${s.phdProgram}</div>
+                    </td>
                     <td><span class="badge ${trackCls(s.track)}">${trackTxt(s.track)}</span></td>
                     <td style="min-width:130px;"><span class="badge ${ieltsCls(s.ieltsTier)}">${s.ieltsShort}</span><div class="meta-muted" style="margin-top:4px;">${s.ieltsDetail}</div></td>
                     <td style="min-width:195px;"><strong>${s.advisors}</strong><div class="meta-muted" style="margin-top:2px;">${s.focus}</div></td>
@@ -1424,6 +1464,7 @@
 
     function render() {
       const list = getFiltered();
+      renderPills("filterDegree", DEGREE_OPTIONS, state.degree, v => state.degree = v);
       renderPills("filterIelts", IELTS_OPTIONS, state.ielts, v => state.ielts = v);
       renderPills("filterTrack", TRACK_OPTIONS, state.track, v => state.track = v);
       renderPills("filterRegion", REGION_OPTIONS, state.region, v => state.region = v);
@@ -1487,11 +1528,11 @@
     };
 
     document.getElementById("btnReset").onclick = () => {
-      state.search = ""; state.ielts = "all"; state.track = "all";
+      state.search = ""; state.degree = "all"; state.ielts = "all"; state.track = "all";
       state.region = "all"; state.major = "all"; state.status = "all";
-      state.favOnly = false; state.sort = "qs";
+      state.favOnly = false; state.sort = "priority";
       document.getElementById("searchInput").value = "";
-      document.getElementById("sortSelect").value = "qs";
+      document.getElementById("sortSelect").value = "priority";
       document.getElementById("statusFilter").value = "all";
       render();
       showToast("已重置全部筛选条件");
