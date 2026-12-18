@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 352 246" width="352" height="246">
+  <rect width="352" height="246" fill="#f7f9fc"/>
+  <!-- LoD3 Building with windows, door, pitched roof -->
+  <g transform="translate(86, 36)">
+    <!-- Front facade -->
+    <rect x="18" y="64" width="96" height="92" fill="#d9e7f6" stroke="#002D72" stroke-width="2"/>
+    <!-- Side facade -->
+    <polygon points="114,64 166,46 166,138 114,156" fill="#adc9e8" stroke="#002D72" stroke-width="2"/>
+    <!-- Roof -->
+    <polygon points="14,64 66,24 118,64" fill="#e74d3c" opacity="0.88" stroke="#002D72" stroke-width="2"/>
+    <polygon points="66,24 118,64 168,46 118,12" fill="#c0392b" opacity="0.88" stroke="#002D72" stroke-width="2"/>
+    <!-- Windows (LoD3 details) -->
+    <g fill="#ffffff" stroke="#043361" stroke-width="1.5">
+      <rect x="30" y="78" width="18" height="20"/><rect x="57" y="78" width="18" height="20"/><rect x="84" y="78" width="18" height="20"/>
+      <rect x="30" y="108" width="18" height="20"/><rect x="84" y="108" width="18" height="20"/>
+      <rect x="57" y="122" width="18" height="34" fill="#dda15e"/>
+    </g>
+    <!-- Side windows -->
+    <polygon points="126,74 140,69 140,88 126,93" fill="#ffffff" stroke="#043361" stroke-width="1.3"/>
+    <polygon points="148,66 160,61 160,80 148,85" fill="#ffffff" stroke="#043361" stroke-width="1.3"/>
+  </g>
+  <text x="176" y="222" text-anchor="middle" font-family="Georgia, serif" font-size="13.5" font-weight="bold" fill="#043361">Fine-Grained LoD3 Reconstruction</text>
+</svg>

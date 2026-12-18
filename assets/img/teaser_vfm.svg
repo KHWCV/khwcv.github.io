@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 352 246" width="352" height="246">
+  <rect width="352" height="246" fill="#f7f9fc"/>
+  <!-- Left: 2D VFM Priors -->
+  <rect x="24" y="54" width="102" height="110" rx="8" fill="#e8f1fb" stroke="#002D72" stroke-width="1.8"/>
+  <rect x="38" y="72" width="32" height="32" rx="3" fill="#39c" opacity="0.75"/>
+  <rect x="78" y="72" width="34" height="50" rx="3" fill="#e74d3c" opacity="0.7"/>
+  <rect x="38" y="112" width="32" height="36" rx="3" fill="#dda15e" opacity="0.85"/>
+  <text x="75" y="182" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#043361" font-weight="bold">2D VFM Priors</text>
+  <!-- Affinity Distillation Arrows -->
+  <path d="M134 95 L206 95" stroke="#c0392b" stroke-width="2.5" stroke-dasharray="5,4"/>
+  <polygon points="204,89 216,95 204,101" fill="#c0392b"/>
+  <path d="M134 126 L206 126" stroke="#002D72" stroke-width="2" stroke-dasharray="5,4"/>
+  <polygon points="204,120 216,126 204,132" fill="#002D72"/>
+  <text x="174" y="84" text-anchor="middle" font-family="sans-serif" font-size="10" fill="#c0392b" font-weight="bold">Proximity</text>
+  <text x="174" y="144" text-anchor="middle" font-family="sans-serif" font-size="10" fill="#002D72" font-weight="bold">Distillation</text>
+  <!-- Right: 3D ALS Point Cloud + Footprint -->
+  <rect x="224" y="54" width="104" height="110" rx="8" fill="#eef4fa" stroke="#043361" stroke-width="1.8"/>
+  <polygon points="242,140 242,84 282,70 310,92 310,140" fill="none" stroke="#e74d3c" stroke-width="2.5"/>
+  <g fill="#002D72">
+    <circle cx="248" cy="96" r="2.2"/><circle cx="262" cy="84" r="2.2"/><circle cx="282" cy="76" r="2.2"/>
+    <circle cx="298" cy="96" r="2.2"/><circle cx="272" cy="112" r="2.2"/><circle cx="256" cy="128" r="2.2"/>
+    <circle cx="292" cy="126" r="2.2"/><circle cx="304" cy="114" r="2.2"/>
+  </g>
+  <text x="276" y="182" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#043361" font-weight="bold">Domain-Gen ALS</text>
+  <text x="176" y="222" text-anchor="middle" font-family="Georgia, serif" font-size="13.5" font-weight="bold" fill="#043361">Vision Foundation Prior Distillation</text>
+</svg>

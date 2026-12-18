@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 352 246" width="352" height="246">
+  <rect width="352" height="246" fill="#f7f9fc"/>
+  <!-- Grid background -->
+  <g stroke="#e4ebf5" stroke-width="1">
+    <line x1="0" y1="60" x2="352" y2="60"/><line x1="0" y1="120" x2="352" y2="120"/><line x1="0" y1="180" x2="352" y2="180"/>
+    <line x1="88" y1="0" x2="88" y2="246"/><line x1="176" y1="0" x2="176" y2="246"/><line x1="264" y1="0" x2="264" y2="246"/>
+  </g>
+  <!-- 3D Semantic Buildings Illustration -->
+  <g transform="translate(36, 46)">
+    <!-- Building 1 -->
+    <polygon points="20,122 20,58 70,38 70,102" fill="#2d6cb4" opacity="0.85"/>
+    <polygon points="70,38 118,56 118,120 70,102" fill="#17457a" opacity="0.9"/>
+    <polygon points="20,58 70,22 118,56 70,38" fill="#e74d3c" opacity="0.9"/>
+    <!-- Building 2 -->
+    <polygon points="136,132 136,74 188,52 188,110" fill="#3a86c8" opacity="0.85"/>
+    <polygon points="188,52 246,72 246,130 188,110" fill="#1f538d" opacity="0.9"/>
+    <polygon points="136,74 188,32 246,72 188,52" fill="#dda15e" opacity="0.95"/>
+    <!-- Point cloud dots overlay -->
+    <g fill="#002D72" opacity="0.65">
+      <circle cx="30" cy="52" r="2"/><circle cx="48" cy="40" r="2"/><circle cx="70" cy="24" r="2.2"/>
+      <circle cx="95" cy="42" r="2"/><circle cx="155" cy="60" r="2"/><circle cx="188" cy="36" r="2.2"/>
+      <circle cx="218" cy="56" r="2"/><circle cx="235" cy="72" r="2"/><circle cx="110" cy="68" r="2"/>
+    </g>
+  </g>
+  <text x="176" y="222" text-anchor="middle" font-family="Georgia, serif" font-size="14" font-weight="bold" fill="#043361">Building3D++ Semantic Reconstruction</text>
+</svg>

@@ -1,0 +1,165 @@
+/* Publication list styling — exact Minimal Light / yjlcv.github.io card anatomy */
+
+.publications {
+  margin-top: 1rem;
+}
+
+.publications ol.bibliography {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.publications ol.bibliography li {
+  min-height: 115px;
+  margin-bottom: 20px;
+}
+
+.pub-row {
+  display: flex;
+  align-items: center;
+  width: 100%;
+}
+
+/* Left Thumbnail + Floating Venue Badge */
+.pub-row .col-sm-3.abbr {
+  flex: 0 0 200px;
+  max-width: 200px;
+  position: relative;
+  padding: 0 15px 0 0;
+}
+
+.pub-row .abbr abbr.badge {
+  position: absolute;
+  top: 8px;
+  left: 10px;
+  display: inline-block;
+  background-color: var(--global-theme-color);
+  color: #ffffff;
+  font-size: 75%;
+  font-weight: 700;
+  line-height: 1.15;
+  padding: 0.25em 0.85rem;
+  border-radius: 0.125rem;
+  text-decoration: none;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.16), 0 2px 10px rgba(0, 0, 0, 0.12);
+  letter-spacing: 0.02em;
+}
+
+.pub-row .abbr abbr.badge.badge-review {
+  background-color: #4a607a;
+}
+
+.pub-row .teaser {
+  display: block;
+  width: 176px;
+  height: 123px;
+  object-fit: cover;
+  border-radius: 8px;
+  box-shadow: 3px 3px 6px rgba(136, 136, 136, 0.55);
+  margin: 5px 0 5px 4px;
+  background-color: #f6f8fb;
+}
+
+@media (prefers-color-scheme: dark) {
+  .pub-row .teaser {
+    box-shadow: 3px 3px 8px rgba(0, 0, 0, 0.55);
+    background-color: #292b38;
+  }
+}
+
+/* Right Paper Info */
+.pub-row .col-sm-9 {
+  flex: 1 1 auto;
+  padding: 0 5px 0 12px;
+  min-width: 0;
+}
+
+.pub-row .title {
+  font-weight: 700;
+  font-size: 16px;
+  line-height: 1.35;
+  margin-bottom: 4px;
+}
+
+.pub-row .title a {
+  color: var(--global-link-color);
+}
+
+.pub-row .title a:hover {
+  color: var(--global-link-hover-color);
+}
+
+.pub-row .author {
+  font-size: 15px;
+  line-height: 1.4;
+  margin-bottom: 3px;
+}
+
+.pub-row .author .self-author {
+  color: var(--highlight-red);
+  font-weight: 700;
+}
+
+.pub-row .periodical {
+  font-size: 15px;
+  line-height: 1.4;
+  margin-bottom: 6px;
+}
+
+.pub-row .links {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+  margin-top: 4px;
+}
+
+.pub-row .links a.btn {
+  display: inline-block;
+  font-size: 12px;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  color: var(--global-strong-color);
+  border: 1px solid var(--global-strong-color);
+  border-radius: 3px;
+  padding: 0.1rem 0.52rem;
+  line-height: 1.45;
+  text-decoration: none;
+  background: transparent;
+  transition: all 0.15s ease;
+}
+
+.pub-row .links a.btn:hover {
+  color: var(--global-link-color);
+  border-color: var(--global-link-color);
+}
+
+.pub-row .links .venue-tag {
+  color: var(--highlight-red);
+  font-weight: 700;
+  font-style: italic;
+  font-size: 14px;
+  margin-left: 2px;
+}
+
+@media print, screen and (max-width: 580px) {
+  .pub-row {
+    display: block;
+  }
+
+  .pub-row .col-sm-3.abbr {
+    max-width: 100%;
+    padding: 0 0 10px 0;
+  }
+
+  .pub-row .teaser {
+    width: 100%;
+    max-width: 240px;
+    height: auto;
+    aspect-ratio: 176 / 123;
+  }
+
+  .pub-row .col-sm-9 {
+    padding: 0;
+  }
+}
