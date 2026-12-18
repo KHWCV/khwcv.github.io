@@ -120,45 +120,13 @@
       box-shadow: var(--shadow-sm);
     }
 
-    /* Hero */
-    .hero {
-      padding: 22px 24px;
-    }
-    .hero-top {
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: space-between;
-      align-items: flex-start;
-      gap: 16px;
-    }
-    .hero-badges {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      gap: 8px;
-      margin-bottom: 8px;
-    }
-    .hero h1 {
-      margin: 0 0 6px;
-      font-size: 24px;
-      font-weight: 800;
-      letter-spacing: -0.02em;
-      line-height: 1.25;
-    }
-    .hero-desc {
-      margin: 0;
-      color: var(--text-muted);
-      font-size: 13.5px;
-      max-width: 780px;
-    }
-    .hero-actions {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 8px;
-      align-items: center;
-    }
+    .hero { padding: 22px 24px; }
+    .hero-top { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-start; gap: 16px; }
+    .hero-badges { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-bottom: 8px; }
+    .hero h1 { margin: 0 0 6px; font-size: 24px; font-weight: 800; letter-spacing: -0.02em; line-height: 1.25; }
+    .hero-desc { margin: 0; color: var(--text-muted); font-size: 13.5px; max-width: 780px; }
+    .hero-actions { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
 
-    /* KPI Strip */
     .kpi-grid {
       display: grid;
       grid-template-columns: repeat(4, minmax(0, 1fr));
@@ -176,76 +144,29 @@
       cursor: pointer;
       transition: all 0.16s ease;
     }
-    .kpi-card:hover {
-      border-color: var(--primary);
-      transform: translateY(-1px);
-    }
+    .kpi-card:hover { border-color: var(--primary); transform: translateY(-1px); }
     .kpi-label { font-size: 12px; color: var(--text-subtle); }
     .kpi-val-row { display: flex; align-items: baseline; gap: 6px; margin-top: 4px; }
     .kpi-val { font-size: 26px; font-weight: 800; font-variant-numeric: tabular-nums; line-height: 1.1; }
     .kpi-sub { font-size: 12px; color: var(--text-subtle); }
 
-    /* Charts */
     .charts-panel { padding: 16px 20px; }
-    .section-head {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      margin-bottom: 12px;
-    }
+    .section-head { display: flex; justify-content: space-between; align-items: center; margin-bottom: 12px; }
     .section-head h2 { margin: 0; font-size: 14px; font-weight: 700; }
-    .charts-grid {
-      display: grid;
-      grid-template-columns: repeat(3, minmax(0, 1fr));
-      gap: 14px;
-    }
-    .chart-box {
-      background: var(--surface-2);
-      border: 1px solid var(--border);
-      border-radius: 12px;
-      padding: 13px 14px;
-    }
+    .charts-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; }
+    .chart-box { background: var(--surface-2); border: 1px solid var(--border); border-radius: 12px; padding: 13px 14px; }
     .chart-title { font-size: 12px; font-weight: 700; color: var(--text-subtle); margin-bottom: 10px; }
     .bar-list { display: flex; flex-direction: column; gap: 9px; }
-    .bar-btn {
-      width: 100%;
-      background: none;
-      border: none;
-      padding: 0;
-      text-align: left;
-      cursor: pointer;
-      color: var(--text);
-    }
+    .bar-btn { width: 100%; background: none; border: none; padding: 0; text-align: left; cursor: pointer; color: var(--text); }
     .bar-btn:hover .bar-name { color: var(--primary); }
-    .bar-meta {
-      display: flex;
-      justify-content: space-between;
-      font-size: 12px;
-      margin-bottom: 4px;
-    }
+    .bar-meta { display: flex; justify-content: space-between; font-size: 12px; margin-bottom: 4px; }
     .bar-name.active { color: var(--primary); font-weight: 700; }
     .bar-count { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; color: var(--text-subtle); }
-    .bar-track {
-      width: 100%;
-      height: 7px;
-      border-radius: 99px;
-      background: var(--bar-bg);
-      overflow: hidden;
-    }
-    .bar-fill {
-      height: 100%;
-      border-radius: 99px;
-      transition: width 0.25s ease;
-    }
+    .bar-track { width: 100%; height: 7px; border-radius: 99px; background: var(--bar-bg); overflow: hidden; }
+    .bar-fill { height: 100%; border-radius: 99px; transition: width 0.25s ease; }
 
-    /* Controls */
     .controls-panel { padding: 16px 20px; display: flex; flex-direction: column; gap: 14px; }
-    .search-row {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 10px;
-      align-items: center;
-    }
+    .search-row { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
     .search-input {
       flex: 1 1 280px;
       background: var(--surface-2);
@@ -270,26 +191,9 @@
     }
     .select-box:focus { border-color: var(--primary); }
 
-    .filter-rows {
-      display: flex;
-      flex-direction: column;
-      gap: 10px;
-      padding-top: 12px;
-      border-top: 1px solid var(--border);
-    }
-    .filter-row {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      gap: 8px;
-    }
-    .filter-label {
-      width: 64px;
-      flex-shrink: 0;
-      font-size: 12px;
-      font-weight: 700;
-      color: var(--text-subtle);
-    }
+    .filter-rows { display: flex; flex-direction: column; gap: 10px; padding-top: 12px; border-top: 1px solid var(--border); }
+    .filter-row { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+    .filter-label { width: 64px; flex-shrink: 0; font-size: 12px; font-weight: 700; color: var(--text-subtle); }
     .pill-group { display: flex; flex-wrap: wrap; gap: 6px; flex: 1; }
 
     .chip {
@@ -308,26 +212,12 @@
       white-space: nowrap;
     }
     .chip:hover { border-color: var(--primary); background: var(--primary-soft); }
-    .chip.active {
-      background: var(--primary);
-      color: var(--primary-fg);
-      border-color: var(--primary);
-      font-weight: 600;
-    }
+    .chip.active { background: var(--primary); color: var(--primary-fg); border-color: var(--primary); font-weight: 600; }
 
-    .view-bar {
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: space-between;
-      align-items: center;
-      gap: 10px;
-      padding-top: 12px;
-      border-top: 1px solid var(--border);
-    }
+    .view-bar { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 10px; padding-top: 12px; border-top: 1px solid var(--border); }
     .view-tabs { display: flex; gap: 6px; overflow-x: auto; }
     .summary-text { font-size: 12.5px; color: var(--text-subtle); }
 
-    /* Badges */
     .badge {
       display: inline-flex;
       align-items: center;
@@ -338,13 +228,7 @@
       line-height: 1.45;
       white-space: nowrap;
     }
-    .b-qs {
-      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
-      font-weight: 700;
-      background: var(--surface-2);
-      border: 1px solid var(--border-strong);
-      color: var(--text);
-    }
+    .b-qs { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-weight: 700; background: var(--surface-2); border: 1px solid var(--border-strong); color: var(--text); }
     .b-primary { background: var(--primary-soft); color: var(--primary); border: 1px solid var(--primary-border); }
     .b-success { background: var(--success-soft); color: var(--success); border: 1px solid var(--success-border); }
     .b-warning { background: var(--warning-soft); color: var(--warning); border: 1px solid var(--warning-border); }
@@ -353,7 +237,6 @@
     .b-teal { background: var(--teal-soft); color: var(--teal); border: 1px solid var(--teal-border); }
     .b-muted { background: var(--surface-2); color: var(--text-subtle); border: 1px solid var(--border); font-weight: 500; border-radius: 99px; }
 
-    /* Cards Grid */
     .cards-grid {
       display: grid;
       grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -374,46 +257,39 @@
       box-shadow: var(--shadow-sm);
       transition: transform 0.16s ease, box-shadow 0.16s ease, border-color 0.16s ease;
     }
-    .school-card > div, .advisor-box, .meta-item > div {
-      min-width: 0;
-    }
-    .school-card:hover {
-      transform: translateY(-2px);
-      border-color: var(--primary-border);
-      box-shadow: var(--shadow-md);
-    }
-    .card-top {
-      display: flex;
-      justify-content: space-between;
-      align-items: flex-start;
-      gap: 8px;
-    }
+    .school-card > div, .advisor-box, .meta-item > div, .program-box { min-width: 0; }
+    .school-card:hover { transform: translateY(-2px); border-color: var(--primary-border); box-shadow: var(--shadow-md); }
+    .card-top { display: flex; justify-content: space-between; align-items: flex-start; gap: 8px; }
     .card-badges { display: flex; flex-wrap: wrap; gap: 6px; }
-    .fav-btn {
-      background: none;
-      border: none;
-      font-size: 18px;
-      line-height: 1;
-      padding: 2px 5px;
-      border-radius: 8px;
-      cursor: pointer;
-      color: var(--text-subtle);
-    }
+    .fav-btn { background: none; border: none; font-size: 18px; line-height: 1; padding: 2px 5px; border-radius: 8px; cursor: pointer; color: var(--text-subtle); }
     .fav-btn:hover { background: var(--surface-2); }
     .fav-btn.is-fav { color: var(--warning); }
 
-    .school-title-row {
-      display: flex;
-      justify-content: space-between;
-      align-items: baseline;
-      gap: 8px;
-      margin-top: 8px;
-    }
+    .school-title-row { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; margin-top: 8px; }
     .school-title { margin: 0; font-size: 16.5px; font-weight: 750; line-height: 1.3; }
     .country-tag { font-size: 12px; color: var(--text-subtle); flex-shrink: 0; }
     .school-sub { font-size: 12.5px; color: var(--text-subtle); margin-top: 2px; }
 
-    .major-row { display: flex; flex-wrap: wrap; gap: 5px; margin-top: 10px; }
+    .program-box {
+      margin-top: 9px;
+      padding: 8px 10px;
+      border-radius: 10px;
+      background: var(--primary-soft);
+      border: 1px solid var(--primary-border);
+      font-size: 12.5px;
+      line-height: 1.45;
+    }
+    .program-label {
+      font-weight: 700;
+      color: var(--primary);
+      display: inline;
+    }
+    .program-name {
+      color: var(--text);
+      font-weight: 600;
+    }
+
+    .major-row { display: flex; flex-wrap: wrap; gap: 5px; margin-top: 9px; }
 
     .advisor-box {
       background: var(--surface-2);
@@ -426,33 +302,13 @@
       gap: 5px;
       margin-top: 10px;
     }
-    .advisor-head {
-      display: flex;
-      justify-content: space-between;
-      align-items: flex-start;
-      gap: 8px;
-      font-weight: 700;
-    }
-    .copy-btn {
-      background: none;
-      border: none;
-      color: var(--link);
-      font-size: 12px;
-      cursor: pointer;
-      padding: 0;
-      flex-shrink: 0;
-    }
+    .advisor-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 8px; font-weight: 700; }
+    .copy-btn { background: none; border: none; color: var(--link); font-size: 12px; cursor: pointer; padding: 0; flex-shrink: 0; }
     .copy-btn:hover { text-decoration: underline; }
     .advisor-note { margin: 0; color: var(--text-muted); }
     .advisor-focus { margin: 0; color: var(--text); }
 
-    .meta-list {
-      display: flex;
-      flex-direction: column;
-      gap: 6px;
-      font-size: 12.5px;
-      margin-top: 10px;
-    }
+    .meta-list { display: flex; flex-direction: column; gap: 6px; font-size: 12.5px; margin-top: 10px; }
     .meta-item { display: flex; gap: 7px; align-items: flex-start; }
     .meta-icon { flex-shrink: 0; }
     .meta-muted { color: var(--text-muted); }
@@ -476,13 +332,7 @@
       cursor: pointer;
     }
 
-    .links-row {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 7px;
-      padding-top: 10px;
-      border-top: 1px solid var(--border);
-    }
+    .links-row { display: flex; flex-wrap: wrap; gap: 7px; padding-top: 10px; border-top: 1px solid var(--border); }
     .link-btn {
       display: inline-flex;
       align-items: center;
@@ -494,41 +344,18 @@
       text-decoration: none !important;
       transition: all 0.15s ease;
     }
-    .link-primary {
-      background: var(--primary);
-      color: var(--primary-fg);
-    }
+    .link-primary { background: var(--primary); color: var(--primary-fg); }
     .link-primary:hover { background: var(--primary-hover); }
-    .link-outline {
-      background: var(--surface-2);
-      color: var(--link);
-      border: 1px solid var(--border);
-    }
+    .link-outline { background: var(--surface-2); color: var(--link); border: 1px solid var(--border); }
     .link-outline:hover { border-color: var(--link); background: var(--primary-soft); }
 
-    /* Table View */
     .table-wrap { overflow-x: auto; }
-    table {
-      width: 100%;
-      border-collapse: collapse;
-      font-size: 12.5px;
-    }
-    th, td {
-      padding: 12px 12px;
-      text-align: left;
-      vertical-align: top;
-      border-bottom: 1px solid var(--border);
-    }
-    th {
-      background: var(--surface-2);
-      color: var(--text-subtle);
-      font-weight: 700;
-      white-space: nowrap;
-    }
+    table { width: 100%; border-collapse: collapse; font-size: 12.5px; }
+    th, td { padding: 12px 12px; text-align: left; vertical-align: top; border-bottom: 1px solid var(--border); }
+    th { background: var(--surface-2); color: var(--text-subtle); font-weight: 700; white-space: nowrap; }
     tbody tr:hover { background: var(--surface-2); }
     .td-links { display: flex; flex-direction: column; gap: 4px; white-space: nowrap; }
 
-    /* Timeline View */
     .timeline-list { display: flex; flex-direction: column; gap: 16px; }
     .phase-card {
       background: var(--surface);
@@ -542,11 +369,7 @@
     }
     .phase-title { margin: 0; font-size: 15px; font-weight: 750; }
     .phase-desc { margin: 2px 0 0; font-size: 12.5px; color: var(--text-muted); }
-    .phase-grid {
-      display: grid;
-      grid-template-columns: repeat(3, minmax(0, 1fr));
-      gap: 12px;
-    }
+    .phase-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
     .mini-card {
       background: var(--surface-2);
       border: 1px solid var(--border);
@@ -556,15 +379,12 @@
       display: flex;
       flex-direction: column;
       gap: 6px;
+      min-width: 0;
     }
     .mini-head { display: flex; justify-content: space-between; align-items: center; gap: 6px; }
     .mini-links { display: flex; flex-wrap: wrap; gap: 8px; padding-top: 4px; }
 
-    .empty-state {
-      padding: 48px 20px;
-      text-align: center;
-      color: var(--text-muted);
-    }
+    .empty-state { padding: 48px 20px; text-align: center; color: var(--text-muted); }
     .hidden { display: none !important; }
 
     .toast {
@@ -595,18 +415,17 @@
 </head>
 <body>
   <div class="container">
-    <!-- ==================== HERO ==================== -->
     <header class="panel hero">
       <div class="hero-top">
         <div>
           <div class="hero-badges">
             <span class="badge b-primary">2028 Fall 全奖博士导航</span>
             <span class="badge b-muted">仅限 QS 2027 前 200 · 不含港澳</span>
-            <a href="https://khwcv.github.io/" target="_blank" rel="noopener noreferrer" style="font-size:12px;font-weight:600;">我的学术主页 khwcv.github.io ↗</a>
+            <a href="https://khwcv.github.io/" target="_blank" rel="noopener noreferrer" style="font-size:12px;font-weight:600;">个人学术主页 khwcv.github.io ↗</a>
           </div>
           <h1>全球 QS 前 200 全奖博士选校与导师可视化导航站</h1>
           <p class="hero-desc">
-            聚焦 <strong>3D 点云处理 · 建筑物重建 · 3DGS / 基础模型 · 数字孪生 / GeoAI</strong> 精选 30 所名校与导师，支持按 <strong>地区、雅思门槛、专业方向、王瑞胜老师人脉路线、投递进度</strong> 交叉筛选，可离线双击随时打开，并支持收藏与进度自动保存在本地浏览器。
+            围绕 <strong>3D 点云处理 · 建筑物重建 · 3DGS / 基础模型 · 数字孪生 / GeoAI</strong> 精选 <strong>31</strong> 所名校与导师，已标注每所学校网申对应的<strong>官方博士专业名称</strong>、雅思门槛、全奖金额与 75+ 直达外链。
           </p>
         </div>
 
@@ -623,35 +442,34 @@
         <button type="button" data-quick="all" class="kpi-card">
           <div class="kpi-label">当前命中项目</div>
           <div class="kpi-val-row">
-            <span id="kpiShown" class="kpi-val">30</span>
-            <span class="kpi-sub">/ 30 所</span>
+            <span id="kpiShown" class="kpi-val">31</span>
+            <span id="kpiTotal" class="kpi-sub">/ 31 所</span>
           </div>
         </button>
         <button type="button" data-quick="friendly" class="kpi-card">
           <div class="kpi-label">免雅思 / 6.5 友好区</div>
           <div class="kpi-val-row">
-            <span class="kpi-val" style="color:var(--success)">22</span>
+            <span id="kpiFriendly" class="kpi-val" style="color:var(--success)">23</span>
             <span class="kpi-sub">一键直筛</span>
           </div>
         </button>
         <button type="button" data-quick="network" class="kpi-card">
           <div class="kpi-label">王老师学术圈（黄金+暗坑）</div>
           <div class="kpi-val-row">
-            <span class="kpi-val" style="color:var(--warning)">19</span>
+            <span id="kpiNetwork" class="kpi-val" style="color:var(--warning)">19</span>
             <span class="kpi-sub">人脉强背书</span>
           </div>
         </button>
         <button type="button" data-quick="hard7" class="kpi-card">
           <div class="kpi-label">明确硬卡雅思 ≥ 7.0</div>
           <div class="kpi-val-row">
-            <span class="kpi-val" style="color:var(--danger)">8</span>
+            <span id="kpiHard7" class="kpi-val" style="color:var(--danger)">8</span>
             <span class="kpi-sub">已单独剥离</span>
           </div>
         </button>
       </div>
     </header>
 
-    <!-- ==================== CHARTS ==================== -->
     <section class="panel charts-panel">
       <div class="section-head">
         <h2>📊 结构分布可视化（点击任意分类柱条可联动筛选）</h2>
@@ -673,11 +491,10 @@
       </div>
     </section>
 
-    <!-- ==================== FILTERS & CONTROLS ==================== -->
     <section class="panel controls-panel">
       <div class="search-row">
         <input id="searchInput" type="search" class="search-input"
-               placeholder="搜索学校、导师、奖学金或关键词（如 UCL、Jan Boehm、南亮亮、3DGS、SINGA、LoD3、ELLIS）..." />
+               placeholder="搜索学校、博士专业、导师或关键词（如 Geomatic、Civil Engineering、Data Science、UCL、Brilakis、3DGS）..." />
         <select id="sortSelect" class="select-box" aria-label="排序方式">
           <option value="qs">按 QS 2027 排名排序</option>
           <option value="ielts">按雅思友好度排序</option>
@@ -722,7 +539,6 @@
       </div>
     </section>
 
-    <!-- ==================== CONTENT ==================== -->
     <main id="mainContainer"></main>
   </div>
 
@@ -735,7 +551,9 @@
         qs: 8, qsLabel: "#=8", ieltsTier: "none", ieltsShort: "免强制雅思",
         ieltsDetail: "无全校统一强制雅思线（面试流利即可，建议 7.0+）",
         track: "gold", trackLabel: "黄金交集", majors: ["点云与建筑重建", "3D视觉与大模型"],
-        dept: "摄影测量与遥感 (PRS) / ETH AI Center", advisors: "Prof. Konrad Schindler", email: "schindler@ethz.ch",
+        dept: "D-BAUG · 摄影测量与遥感 (PRS) / ETH AI Center",
+        phdProgram: "Dr. sc. ETH Zurich in Civil, Environmental and Geomatic Engineering (D-BAUG) / ETH AI Center Doctoral Fellowship",
+        advisors: "Prof. Konrad Schindler", email: "schindler@ethz.ch",
         connection: "ISPRS 摄影测量与点云基础模型泰斗，与王老师同属核心社区；同时为 ETH AI Center 与 ELLIS 核心导师",
         focus: "点云基础模型、视觉 AI、大规模三维城市理解与测绘",
         fundingName: "ETH AI Center Fellowship / ELLIS PhD",
@@ -752,7 +570,9 @@
         qs: 22, qsLabel: "#=22", ieltsTier: "none", ieltsShort: "免强制雅思",
         ieltsDetail: "无全校强制雅思线（博士院推荐 C1/7.0 水平）",
         track: "gold", trackLabel: "黄金交集", majors: ["城市遥感与GeoAI", "3D视觉与大模型"],
-        dept: "环境计算与地球观测实验室 (ECEO)", advisors: "Prof. Devis Tuia", email: "",
+        dept: "环境计算与地球观测实验室 (ECEO)",
+        phdProgram: "PhD in Civil and Environmental Engineering (EDCE)（可联申计算机 EDIC）",
+        advisors: "Prof. Devis Tuia", email: "",
         connection: "ISPRS / IEEE GRSS 欧洲顶级学者、ELLIS 成员，与王老师同属遥感视觉核心圈",
         focus: "多模态遥感基础模型、空地融合与城市建筑环境数字孪生",
         fundingName: "EPFL 博士院 (EDCE/EDIC) + ELLIS",
@@ -769,7 +589,8 @@
         qs: 25, qsLabel: "#25", ieltsTier: "none", ieltsShort: "免强制雅思",
         ieltsDetail: "无全校强制雅思线（个别结构化小项目要 6.5，以面试为主）",
         track: "gold", trackLabel: "黄金交集", majors: ["点云与建筑重建", "数字孪生与BIM", "城市遥感与GeoAI"],
-        dept: "地理信息 / 工程测量 / 地球观测数据科学 + DLR",
+        dept: "TUM School of Engineering and Design (ASG) + DLR",
+        phdProgram: "Dr.-Ing. in Aerospace and Geodesy（航空航天与测绘工程）/ MUDS Data Science PhD",
         advisors: "Prof. Xiaoxiang Zhu / Thomas H. Kolbe / Christoph Holst / DLR Ksenia Bittner", email: "thomas.kolbe@tum.de",
         connection: "德国 ISPRS 核心重镇（TUM2TWIN LoD3 重建）；联动 DLR Dr. Ksenia Bittner（ISPRS WG II/3 主席，与王老师平行主席！）",
         focus: "TUM2TWIN 城市数字孪生、LoD3 建筑重建、3DGS、PolyGNN 与全球建筑图谱",
@@ -789,7 +610,9 @@
         qs: 43, qsLabel: "#=43", ieltsTier: "none", ieltsShort: "免强制雅思",
         ieltsDetail: "无全国统一硬性雅思分（英语面试评估，建议 ≥6.5）",
         track: "network", trackLabel: "人脉暗坑", majors: ["点云与建筑重建", "3D视觉与大模型"],
-        dept: "ENPC IMAGINE 组（同圈法国 Inria）", advisors: "Dr. Loic Landrieu（同圈 Inria: Dr. Florent Lafarge）", email: "",
+        dept: "ENPC IMAGINE / LIGM 实验室（同圈法国 Inria）",
+        phdProgram: "PhD in Computer Science / Applied Mathematics（ENPC · École Doctorale MSTIC）",
+        advisors: "Dr. Loic Landrieu（同圈 Inria: Dr. Florent Lafarge）", email: "",
         connection: "欧洲 3D 点云分割与建筑表面重建顶会核心小同行（SuperPoint Graph / AnySat）",
         focus: "大规模点云分割、通用遥感表征基础模型、城市三维表面重建",
         fundingName: "法国博士全薪合同（ANR / ERC / 博士院）",
@@ -802,7 +625,9 @@
         qs: 104, qsLabel: "#104", ieltsTier: "none", ieltsShort: "免强制雅思",
         ieltsDetail: "无全校强制雅思分（英语流利面试，建议 ≥6.5）",
         track: "open", trackLabel: "公开明牌", majors: ["3D视觉与大模型", "点云与建筑重建"],
-        dept: "Computer Vision Group", advisors: "Prof. Bastian Leibe", email: "",
+        dept: "Computer Vision Group (Department of Computer Science)",
+        phdProgram: "Dr. rer. nat. in Computer Science（计算机科学博士）",
+        advisors: "Prof. Bastian Leibe", email: "",
         connection: "欧洲计算机视觉与 LiDAR 3D 场景感知世界顶流，ELLIS 核心导师",
         focus: "LiDAR 3D 点云感知、三维目标检测与场景理解、动态 3D 重建",
         fundingName: "ELLIS PhD Program + 德国 TV-L E13",
@@ -818,7 +643,9 @@
         qs: 110, qsLabel: "#110", ieltsTier: "none", ieltsShort: "免强制雅思",
         ieltsDetail: "无全校强制雅思线（英语面试评估，建议 ≥6.5）",
         track: "network", trackLabel: "人脉暗坑", majors: ["点云与建筑重建", "数字孪生与BIM"],
-        dept: "摄影测量与遥感研究所 (IPF)", advisors: "Prof. Boris Jutzi / Prof. Martin Weinmann", email: "",
+        dept: "摄影测量与遥感研究所 (IPF) · BGU 学院",
+        phdProgram: "Dr.-Ing. in Geodesy and Geoinformatics（测绘与地理信息工程）",
+        advisors: "Prof. Boris Jutzi / Prof. Martin Weinmann", email: "",
         connection: "德国 ISPRS Commission II 核心铁圈，与 TUM 合发 Texture2LoD3，与王老师小同行关系密切",
         focus: "3D 激光点云处理、移动测绘、LoD3 建筑重建、3DGS 与多模态数字孪生",
         fundingName: "德国 TV-L E13 全薪合同（DFG / EU 课题）",
@@ -835,7 +662,9 @@
         qs: 191, qsLabel: "#=191", ieltsTier: "none", ieltsShort: "免强制雅思",
         ieltsDetail: "无全校强制雅思证书（导师面试评估，参考 6.5）",
         track: "network", trackLabel: "人脉暗坑", majors: ["点云与建筑重建"],
-        dept: "测绘与地理信息系 · 摄影测量组", advisors: "Prof. Norbert Pfeifer", email: "",
+        dept: "测绘与地理信息系 · 摄影测量组",
+        phdProgram: "Doctoral Programme in Engineering Sciences — Geodesy and Geoinformation (Dr. techn.)",
+        advisors: "Prof. Norbert Pfeifer", email: "",
         connection: "欧洲机载激光雷达 (ALS) 点云处理权威，ISPRS 资深元老圈",
         focus: "高密度机载激光扫描 (ALS) 点云分类、三维城市与地形建模",
         fundingName: "奥地利全薪科研雇员合同",
@@ -848,7 +677,9 @@
         qs: 8, qsLabel: "#=8", ieltsTier: "6.5", ieltsShort: "雅思 6.5 (6.0)",
         ieltsDetail: "CEGE 博士 Level 1：总分 6.5，各单项 ≥ 6.0",
         track: "gold", trackLabel: "黄金交集", majors: ["点云与建筑重建", "3D视觉与大模型", "数字孪生与BIM"],
-        dept: "土木、环境与测绘工程系 (CEGE)", advisors: "Prof. Jan Boehm（头号首选）", email: "j.boehm@ucl.ac.uk",
+        dept: "土木、环境与测绘工程系 (CEGE)",
+        phdProgram: "Civil, Environmental and Geomatic Engineering MPhil/PhD（土木、环境与测绘工程）",
+        advisors: "Prof. Jan Boehm（头号首选）", email: "j.boehm@ucl.ac.uk",
         connection: "最铁直系班子！2026–2030 ISPRS Commission II 副主席，王瑞胜老师为下属 WG II/2 主席",
         focus: "Mobile LiDAR + 视觉语言模型建筑感知、3DGS 多模态数据融合矢量更新、基础设施 AI",
         fundingName: "UCL-RES 校级全奖 / EPSRC IDLA 校企合作项",
@@ -861,11 +692,32 @@
         ]
       },
       {
+        id: "ntu_cee", schoolEn: "NTU (Civil & Env. Eng.)", schoolCn: "南洋理工大学（土木与环境工程学院）", country: "新加坡", region: "新加坡",
+        qs: 12, qsLabel: "#12", ieltsTier: "6.5", ieltsShort: "雅思 6.5 起",
+        ieltsDetail: "工学院官方底线 6.5（冲 NPGS 校长全奖建议 7.0）",
+        track: "gold", trackLabel: "黄金交集", majors: ["数字孪生与BIM", "点云与建筑重建"],
+        dept: "School of Civil and Environmental Engineering (CEE)",
+        phdProgram: "PhD in Civil Engineering（土木工程 / 建造信息技术与数字孪生）",
+        advisors: "Prof. Ioannis Brilakis（2027.01 从剑桥履新 NTU CEE 院长！）", email: "",
+        connection: "重磅动态！原剑桥点云→BIM/数字孪生泰斗 2027 年 1 月起出任 NTU CEE 院长兼校长讲席教授，2027–2028 启动经费极充裕，与 ISPRS/Jan Boehm 同圈！",
+        focus: "激光点云自动化生成建筑/基础设施几何数字孪生 (BIM/BrIM)、建造计算机视觉",
+        fundingName: "SINGA / NTU NPGS / NTU Research Scholarship / 院长启动经费",
+        fundingAmount: "全免学费 + SGD 2,700 → 3,200+ / 月（免税，无返乡）",
+        deadlineBucket: "2027-12", deadlineText: "SINGA 2027.12.01；NTU 校申 2027.11 – 2028.01",
+        links: [
+          { label: "NTU NPGS 全奖", url: "https://www.ntu.edu.sg/admissions/graduate/scholarships/nanyang-president-s-graduate-scholarship", primary: true },
+          { label: "SINGA 全奖页", url: "https://www.a-star.edu.sg/scholarships", primary: true },
+          { label: "Ioannis Brilakis 简介", url: "https://www.eng.cam.ac.uk/profiles/ib340", primary: false }
+        ]
+      },
+      {
         id: "purdue", schoolEn: "Purdue University", schoolCn: "普渡大学", country: "美国", region: "美国",
         qs: 100, qsLabel: "#=100", ieltsTier: "6.5", ieltsShort: "雅思 6.5",
         ieltsDetail: "研究生院最低 6.5（读 6.5 / 听 6.0 / 说 6.0 / 写 5.5）",
         track: "gold", trackLabel: "黄金交集", majors: ["点云与建筑重建"],
-        dept: "Lyles 土木与建造工程学院", advisors: "Prof. Ayman Habib / Prof. Jie Shan（单杰）", email: "ahabib@purdue.edu",
+        dept: "Lyles 土木与建造工程学院",
+        phdProgram: "PhD in Civil Engineering (Geomatics Engineering 测绘工程方向)",
+        advisors: "Prof. Ayman Habib / Prof. Jie Shan（单杰）", email: "ahabib@purdue.edu",
         connection: "铁杆老同事！Ayman Habib 曾与王瑞胜老师在卡尔加里大学测绘系长期共事；单杰教授为点云建筑重建泰斗",
         focus: "机载/移动 LiDAR 点云标定与分割、基元驱动建筑物三维重建",
         fundingName: "美国工科成熟 GRA / GTA + Fellowship",
@@ -883,6 +735,7 @@
         ieltsDetail: "全校研究生底线 6.5（部分热门 CS/ECE 子项目偏好 7.0）",
         track: "network", trackLabel: "人脉暗坑", majors: ["点云与建筑重建", "3D视觉与大模型"],
         dept: "CS / ECE / CIM 智能机器中心 / 地理系",
+        phdProgram: "PhD in Computer Science (Siddiqi) / PhD in ECE (Nowrouzezahrai) / PhD in Geography (Kalacska)",
         advisors: "Prof. Kaleem Siddiqi / Derek Nowrouzezahrai / Margaret Kalacska", email: "",
         connection: "王瑞胜教授的博士母校（McGill ECE PhD），在工学院与 CIM 有天然校友圈",
         focus: "3D 点云图卷积特征学习、神经隐式表面重建、UAV/LiDAR 三维测绘",
@@ -899,7 +752,9 @@
         qs: 60, qsLabel: "#60", ieltsTier: "6.5", ieltsShort: "雅思 6.5 (6.0)",
         ieltsDetail: "全校通用底线 6.5（单项 ≥6.0）；个别博士院会要求 7.0",
         track: "network", trackLabel: "人脉暗坑", majors: ["数字孪生与BIM", "点云与建筑重建"],
-        dept: "土木工程系 · Geomatics 课题组", advisors: "Prof. Maarten Vergauwen", email: "",
+        dept: "土木工程系 · Geomatics 课题组",
+        phdProgram: "PhD in Engineering Technology（工程技术博士 · 土木/测绘 Geomatics）",
+        advisors: "Prof. Maarten Vergauwen", email: "",
         connection: "欧洲 Scan-to-BIM 与实景建筑点云重建领军学者，ISPRS 欧洲核心圈",
         focus: "点云自动化 Scan-to-BIM、建筑结构语义分割与几何质量建模",
         fundingName: "比利时全薪博士雇员（课题经费 / FWO）",
@@ -915,7 +770,9 @@
         qs: 83, qsLabel: "#83", ieltsTier: "6.5", ieltsShort: "雅思 6.5 (5.5)",
         ieltsDetail: "标准 English 6 门槛：总分 6.5，各单项 ≥ 5.5",
         track: "network", trackLabel: "人脉暗坑", majors: ["城市遥感与GeoAI"],
-        dept: "测绘地理信息系 (Division of Geoinformatics)", advisors: "Prof. Yifang Ban（班毅芳）", email: "",
+        dept: "测绘地理信息系 (Division of Geoinformatics)",
+        phdProgram: "PhD in Geodesy and Geoinformatics（大地测量与地理信息博士项目）",
+        advisors: "Prof. Yifang Ban（班毅芳）", email: "",
         connection: "ISPRS 资深华人女大牛、测绘系主任，与王老师同属国际遥感测绘核心圈",
         focus: "AI 驱动地球观测、大规模城市遥感测绘与时空变化检测",
         fundingName: "瑞典 4–5 年全薪大学雇员",
@@ -928,7 +785,9 @@
         qs: 87, qsLabel: "#87", ieltsTier: "6.5", ieltsShort: "约 6.0–6.5",
         ieltsDetail: "英语 B2/C1 水平即可（约对应 IELTS 6.0–6.5）",
         track: "network", trackLabel: "人脉暗坑", majors: ["点云与建筑重建", "数字孪生与BIM"],
-        dept: "DABC 建筑环境与土木系", advisors: "Prof. Marco Scaioni / Prof. Francesco Nex", email: "",
+        dept: "DABC 建筑环境与土木系",
+        phdProgram: "PhD in Architecture, Built Environment and Construction Engineering (ABC-PhD)",
+        advisors: "Prof. Marco Scaioni / Prof. Francesco Nex", email: "",
         connection: "ISPRS 摄影测量、无人机测绘与激光扫描建筑重建核心大牛圈",
         focus: "激光点云处理、UAV 摄影测量、建筑与文化遗产高精度三维重建",
         fundingName: "意大利 3 年制博士奖学金 / 欧盟定向课题岗",
@@ -944,7 +803,9 @@
         qs: 125, qsLabel: "#125", ieltsTier: "6.5", ieltsShort: "雅思 6.5 (6.0)",
         ieltsDetail: "计算机系博士明确要求：总分 6.5，各单项 ≥ 6.0",
         track: "network", trackLabel: "人脉暗坑", majors: ["3D视觉与大模型", "城市遥感与GeoAI"],
-        dept: "Computer Science · 空间智能中心", advisors: "Prof. Michael Ying Yang（杨英）", email: "",
+        dept: "Department of Computer Science · 空间智能中心",
+        phdProgram: "PhD in Computer Science（计算机科学博士）",
+        advisors: "Prof. Michael Ying Yang（杨英）", email: "",
         connection: "2026 ISPRS Samuel Gamble Award 得主（与王老师 2022 获同一最高荣誉！），原 Twente ITC 教授",
         focus: "空间智能、计算机视觉、多模态三维场景理解与遥感 AI",
         fundingName: "Bath URSA 校奖 / EPSRC 国际名额 / 课题组经费",
@@ -957,7 +818,9 @@
         qs: 126, qsLabel: "#=126", ieltsTier: "6.5", ieltsShort: "雅思 6.5 (写6.0)",
         ieltsDetail: "总分 6.5，写作 ≥ 6.0（单项一般 ≥ 5.5）",
         track: "network", trackLabel: "人脉暗坑", majors: ["点云与建筑重建"],
-        dept: "建成环境系 (Dept. of Built Environment) + FGI", advisors: "Prof. Juha Hyyppä / Dr. Matti Vaaja", email: "",
+        dept: "建成环境系 (Dept. of Built Environment) + FGI",
+        phdProgram: "Doctoral Programme in Engineering — Geoinformatics / Built Environment（地理信息工程博士）",
+        advisors: "Prof. Juha Hyyppä / Dr. Matti Vaaja", email: "",
         connection: "Juha Hyyppä 是全球激光雷达与点云领域殿堂级泰斗（ISPRS Fellow），与王老师同一顶层圈子",
         focus: "机载/车载/多光谱激光雷达点云处理、三维实景重建与变化监测",
         fundingName: "芬兰全薪科研雇员（芬兰科学院 / EU 项目）",
@@ -970,7 +833,9 @@
         qs: 154, qsLabel: "#154", ieltsTier: "6.5", ieltsShort: "雅思 6.5 (口6.0)",
         ieltsDetail: "总分 6.5，口语 ≥ 6.0",
         track: "network", trackLabel: "人脉暗坑", majors: ["城市遥感与GeoAI", "点云与建筑重建"],
-        dept: "地理信息科学与遥感实验室 (GRS)", advisors: "GRS 遥感与点云研究组（Martin Herold / Lammert Kooistra 等）", email: "",
+        dept: "地理信息科学与遥感实验室 (GRS)",
+        phdProgram: "PhD in Environmental Sciences — Geo-Information Science and Remote Sensing (SENSE 博士院)",
+        advisors: "GRS 遥感与点云研究组（Martin Herold / Lammert Kooistra 等）", email: "",
         connection: "荷兰顶级遥感与激光雷达地信重镇，与 TU Delft / Twente 共享荷兰地学圈",
         focus: "LiDAR 点云、多源遥感融合与空间信息科学",
         fundingName: "荷兰 4 年雇员制全薪博士",
@@ -983,7 +848,8 @@
         qs: 2, qsLabel: "#=2", ieltsTier: "6.5", ieltsShort: "雅思 6.5 (6.0)",
         ieltsDetail: "Standard 级（工程/CS 主流）：总分 6.5，各单项 ≥ 6.0",
         track: "open", trackLabel: "公开明牌", majors: ["3D视觉与大模型"],
-        dept: "Department of Computing / Dyson Robotics Lab",
+        dept: "Department of Computing / EEE",
+        phdProgram: "PhD in Computing（Davison / Birdal）；PhD in Electrical & Electronic Engineering（Mikolajczyk）",
         advisors: "Prof. Andrew J. Davison / Dr. Tolga Birdal / Prof. Krystian Mikolajczyk", email: "",
         connection: "公开硬刚顶校！不靠人脉，靠专业第 1 + CVPR/AAAI 冲每年 50 个不限国籍校长全奖",
         focus: "3D Gaussian Splatting + 实时 SLAM、几何计算机视觉与稀疏视角三维重建",
@@ -1001,7 +867,9 @@
         qs: 10, qsLabel: "#10", ieltsTier: "6.5", ieltsShort: "雅思 6.5",
         ieltsDetail: "SoC 计算机学院博士底线 6.5（冲顶配 PGF 建议 7.0）",
         track: "open", trackLabel: "公开明牌", majors: ["3D视觉与大模型", "点云与建筑重建"],
-        dept: "School of Computing · CVRP Lab", advisors: "Prof. Gim Hee Lee", email: "dcslgh@nus.edu.sg",
+        dept: "School of Computing · CVRP Lab",
+        phdProgram: "PhD in Computer Science（计算机科学博士）",
+        advisors: "Prof. Gim Hee Lee", email: "dcslgh@nus.edu.sg",
         connection: "3D 计算机视觉、点云处理、3DGS 与 SLAM 顶级大牛，适合发挥你的顶会与转向优势",
         focus: "3D 点云感知、神经三维重建、3D Gaussian Splatting、空间 AI",
         fundingName: "SINGA / NUS Research Scholarship / PGF",
@@ -1015,11 +883,13 @@
         ]
       },
       {
-        id: "ntu", schoolEn: "Nanyang Tech. Univ. (NTU)", schoolCn: "南洋理工大学", country: "新加坡", region: "新加坡",
+        id: "ntu", schoolEn: "NTU (Computing & Data Sci.)", schoolCn: "南洋理工大学（计算与数据科学学院）", country: "新加坡", region: "新加坡",
         qs: 12, qsLabel: "#12", ieltsTier: "6.5", ieltsShort: "雅思 6.5 起",
-        ieltsDetail: "工学院 / CCDS 官方底线 6.5（冲 NPGS 校长全奖建议 7.0）",
+        ieltsDetail: "CCDS 官方底线 6.5（冲 NPGS 校长全奖建议 7.0）",
         track: "open", trackLabel: "公开明牌", majors: ["3D视觉与大模型", "点云与建筑重建"],
-        dept: "College of Computing & Data Science (CCDS)", advisors: "Prof. Ziwei Liu（刘子纬） / Prof. Ying He（何颖）", email: "",
+        dept: "College of Computing & Data Science (CCDS)",
+        phdProgram: "PhD in Computer Science（计算机科学博士 · CCDS）",
+        advisors: "Prof. Ziwei Liu（刘子纬） / Prof. Ying He（何颖）", email: "",
         connection: "世界顶级视觉与三维几何组，公开全奖通道极成熟、对论文和专业第一极友好",
         focus: "多模态视觉基础模型与 3D 感知（Ziwei Liu）；点云/网格三维几何计算与重建（Ying He）",
         fundingName: "SINGA / NTU NPGS / NTU Research Scholarship",
@@ -1037,7 +907,9 @@
         qs: 45, qsLabel: "#=45", ieltsTier: "6.5", ieltsShort: "雅思 6.5 (6.0)",
         ieltsDetail: "研究生院最低 6.5，各单项 ≥ 6.0",
         track: "open", trackLabel: "公开明牌", majors: ["3D视觉与大模型", "点云与建筑重建"],
-        dept: "Computer Science / 林业遥感学院", advisors: "Prof. Kwang Moo Yi / Prof. Nicholas Coops", email: "",
+        dept: "Computer Science / 林业遥感学院",
+        phdProgram: "PhD in Computer Science（Yi）；PhD in Forestry — Remote Sensing（Coops）",
+        advisors: "Prof. Kwang Moo Yi / Prof. Nicholas Coops", email: "",
         connection: "加拿大顶校 4 年保底全奖机制明确；覆盖 3DGS 计算机视觉与机载 LiDAR 遥感双方向",
         focus: "3D 计算机视觉、3DGS 与三维重建（Yi）；机载激光雷达遥感测绘（Coops）",
         fundingName: "Four Year Doctoral Fellowship (4YF) + RA/TA",
@@ -1054,7 +926,9 @@
         qs: 51, qsLabel: "#51", ieltsTier: "6.5", ieltsShort: "雅思 6.5 起",
         ieltsDetail: "研究生院官方最低 6.5（热门 CS 方向建议 7.0）",
         track: "open", trackLabel: "公开明牌", majors: ["数字孪生与BIM", "3D视觉与大模型"],
-        dept: "土木与环境工程系 (LIVE Lab) / EECS", advisors: "Prof. Vineet Kamat / Carol Menassa / Andrew Owens", email: "",
+        dept: "土木与环境工程系 (LIVE Lab) / EECS",
+        phdProgram: "PhD in Civil Engineering（Kamat/Menassa）；PhD in Computer Science & Engineering（Owens）",
+        advisors: "Prof. Vineet Kamat / Carol Menassa / Andrew Owens", email: "",
         connection: "美国顶级公立工学院，博士标配 5 年全额资助保障",
         focus: "建筑与基础设施点云感知、智能建造数字孪生、多模态三维视觉",
         fundingName: "工学院 5 年全额资助（GRA / GTA / Rackham）",
@@ -1070,7 +944,9 @@
         qs: 74, qsLabel: "#74", ieltsTier: "6.5", ieltsShort: "雅思 6.5 可录",
         ieltsDetail: "6.5 即可 Limited Status 录取（入学后补英语课）；7.5 免修",
         track: "open", trackLabel: "公开明牌", majors: ["数字孪生与BIM", "点云与建筑重建", "3D视觉与大模型"],
-        dept: "土木系 (RAAMAC Lab) / Siebel 计算机学院", advisors: "Prof. Mani Golparvar-Fard / Prof. Shenlong Wang（王申龙）", email: "",
+        dept: "土木系 (RAAMAC Lab) / Siebel 计算机学院",
+        phdProgram: "PhD in Civil Engineering（Golparvar-Fard）；PhD in Computer Science（王申龙）",
+        advisors: "Prof. Mani Golparvar-Fard / Prof. Shenlong Wang（王申龙）", email: "",
         connection: "全美土木+CS 双顶流！Mani 是建筑点云三维重建与数字孪生领军人物；王申龙主攻 LiDAR/3D 城市感知",
         focus: "建筑实景捕捉点云三维重建与 AI 数字孪生、LiDAR 3D 城市场景理解",
         fundingName: "美国工科 / CS 100% 全额 GRA / GTA",
@@ -1083,20 +959,23 @@
         ]
       },
       {
-        id: "cambridge", schoolEn: "University of Cambridge", schoolCn: "剑桥大学（工程系）", country: "英国", region: "英国",
-        qs: 6, qsLabel: "#6", ieltsTier: "7.0", ieltsShort: "硬卡 7.0 (听写说7.0)",
-        ieltsDetail: "工程系全表最严：总分 7.0，听 7.0 / 写 7.0 / 说 7.0 / 读 6.5（支持先拿 Con-Offer 后补语言）",
-        track: "gold", trackLabel: "黄金交集", majors: ["数字孪生与BIM", "点云与建筑重建"],
-        dept: "Department of Engineering · Construction IT", advisors: "Prof. Ioannis Brilakis", email: "",
-        connection: "点云自动生成建筑物/基础设施几何数字孪生与 BIM 国际权威，与 ISPRS / Jan Boehm 同一大圈",
-        focus: "激光点云→几何数字孪生 (BIM/BrIM) 自动化重建、数据驱动土木工程",
+        id: "cambridge", schoolEn: "University of Cambridge", schoolCn: "剑桥大学（计算机系）", country: "英国", region: "英国",
+        qs: 6, qsLabel: "#6", ieltsTier: "7.0", ieltsShort: "硬卡 7.0 (单项7.0)",
+        ieltsDetail: "总分 7.0，各单项 ≥ 7.0（支持先拿 Con-Offer 后补语言）",
+        track: "open", trackLabel: "公开明牌", majors: ["点云与建筑重建", "3D视觉与大模型"],
+        dept: "Dept. of Computer Science and Technology · CORE Lab",
+        phdProgram: "PhD in Computer Science（计算机科学博士 · 3D 几何与视觉 AI）",
+        advisors: "Dr. Cengiz Öztireli（注：原剑桥 Brilakis 教授已于 2027.01 转任 NTU）", email: "",
+        connection: "剑桥 CORE Lab 负责人，专注点云表面重建、可微表面 Splatting 与结构感知三维生成",
+        focus: "点集曲面重建、可微 3D Splatting、结构感知点云扩散模型与动态 3D 场景重建",
         fundingName: "Gates Cambridge / Cambridge Trust",
         fundingAmount: "全免学费 + 约 GBP 23,152+ / 年 + 机票/签证/医保全包",
         deadlineBucket: "2027-12", deadlineText: "2027 年 12 月初 或 2028 年 1 月初",
         links: [
           { label: "Gates Cambridge 申请页", url: "https://www.gatescambridge.org/apply/how-to-apply/", primary: true },
           { label: "Cambridge Trust 官网", url: "https://www.cambridgetrust.org/", primary: true },
-          { label: "Ioannis Brilakis 主页", url: "https://www.eng.cam.ac.uk/profiles/ib340", primary: false }
+          { label: "Cengiz Öztireli 主页", url: "https://www.cl.cam.ac.uk/~aco41/", primary: false },
+          { label: "CORE Lab 官网", url: "https://core-lab.io/", primary: false }
         ]
       },
       {
@@ -1104,7 +983,9 @@
         qs: 10, qsLabel: "#10", ieltsTier: "7.0", ieltsShort: "硬卡雅思 7.0",
         ieltsDetail: "CDE 学院博士明确要求：总分 ≥ 7.0",
         track: "gold", trackLabel: "黄金交集", majors: ["城市遥感与GeoAI", "点云与建筑重建", "数字孪生与BIM"],
-        dept: "Urban Analytics Lab (CDE)", advisors: "Prof. Filip Biljecki", email: "filip@nus.edu.sg",
+        dept: "Department of Architecture · Urban Analytics Lab (CDE)",
+        phdProgram: "PhD in Architecture（建筑学博士 · 城市分析与三维城市建模方向）",
+        advisors: "Prof. Filip Biljecki", email: "filip@nus.edu.sg",
         connection: "TU Delft 3D Geoinfo 出身，与欧陆/ISPRS 3D 城市建模圈无缝对接（2026 皇家地理学会 Gill 奖得主）",
         focus: "3D 城市模型、大规模建筑足迹/属性推断、城市数字孪生与 GeoAI",
         fundingName: "SINGA / NUS PGF / NUS Research Scholarship",
@@ -1121,7 +1002,9 @@
         qs: 32, qsLabel: "#32", ieltsTier: "7.0", ieltsShort: "硬卡 7.0 (6.5)",
         ieltsDetail: "总分 7.0，各单项 ≥ 6.5",
         track: "open", trackLabel: "公开明牌", majors: ["3D视觉与大模型", "点云与建筑重建"],
-        dept: "Department of Computer Science", advisors: "Prof. David Lindell / Prof. Igor Gilitschenski", email: "",
+        dept: "Department of Computer Science",
+        phdProgram: "PhD in Computer Science（计算机科学博士）",
+        advisors: "Prof. David Lindell / Prof. Igor Gilitschenski", email: "",
         connection: "加拿大 AI 与 3D 计算机视觉第一重镇，公开标准博士全额资助包",
         focus: "神经三维重建、计算成像、LiDAR 与自动驾驶/城市场景 3D 感知",
         fundingName: "UofT CS 博士标准全额资助包",
@@ -1138,7 +1021,8 @@
         qs: 48, qsLabel: "#48", ieltsTier: "7.0", ieltsShort: "硬卡 7.0 (6.5)",
         ieltsDetail: "全校硬性门槛：总分 ≥ 7.0，各单项均 ≥ 6.5",
         track: "network", trackLabel: "人脉暗坑", majors: ["点云与建筑重建", "数字孪生与BIM"],
-        dept: "3D Geoinformation Group / 激光遥感组",
+        dept: "建筑与建成环境学院 (BK) · 3D Geoinformation / CiTG",
+        phdProgram: "PhD in Architecture and the Built Environment（南亮亮/Stoter）；PhD in Civil Eng. & Geosciences（Lindenbergh）",
         advisors: "Dr. Liangliang Nan（南亮亮） / Jantien Stoter / Hugo Ledoux / Roderik Lindenbergh", email: "Liangliang.Nan@tudelft.nl",
         connection: "全球点云建筑物三维重建绝对天花板（PolyFit / City3D / Loops2Roofs），与王老师 100% 核心小同行",
         focus: "机载/地面点云三维建筑物几何重建、屋顶/立面建模与城市级 3D GIS",
@@ -1152,7 +1036,9 @@
         qs: 55, qsLabel: "#55", ieltsTier: "7.0", ieltsShort: "硬卡 7.0–7.5",
         ieltsDetail: "工学院 / 计算机学院主流要求 7.0 – 7.5",
         track: "open", trackLabel: "公开明牌", majors: ["数字孪生与BIM", "3D视觉与大模型"],
-        dept: "土木系 (CEE) / 机器人研究所 (RI)", advisors: "Prof. Burcu Akinci / Prof. Shubham Tulsiani", email: "",
+        dept: "土木与环境工程系 (CEE) / 机器人研究所 (RI)",
+        phdProgram: "PhD in Civil and Environmental Engineering（Akinci）；PhD in Robotics（Tulsiani）",
+        advisors: "Prof. Burcu Akinci / Prof. Shubham Tulsiani", email: "",
         connection: "CMU 土木数字孪生与全球第一机器人/3D 视觉殿堂，公开全额 GRA/Fellowship",
         focus: "建筑点云→BIM 与全生命周期数字孪生（Akinci）；通用 3D 几何重建（Tulsiani）",
         fundingName: "工学院 / SCS 全额 GRA & Fellowship",
@@ -1168,7 +1054,9 @@
         qs: 60, qsLabel: "#60", ieltsTier: "7.0", ieltsShort: "硬卡 7.0 (6.5)",
         ieltsDetail: "通常硬性要求总分 7.0，单项 ≥ 6.5（少数外资课题可放宽至 6.5）",
         track: "open", trackLabel: "公开明牌", majors: ["3D视觉与大模型", "点云与建筑重建"],
-        dept: "Informatics Institute · 3D Vision", advisors: "Prof. Martin R. Oswald", email: "",
+        dept: "Informatics Institute · 3D Vision",
+        phdProgram: "PhD in Informatics / Computer Science（信息学 / 计算机科学博士）",
+        advisors: "Prof. Martin R. Oswald", email: "",
         connection: "原 ETH 3D 视觉大牛转任 UvA，ELLIS 核心导师，方向直指 3D 重建与 3DGS",
         focus: "语义三维重建、3D Gaussian Splatting、神经几何表征与优化",
         fundingName: "ELLIS PhD Program + 荷兰 4 年雇员制全薪",
@@ -1184,7 +1072,9 @@
         qs: 98, qsLabel: "#=98", ieltsTier: "7.0", ieltsShort: "硬卡 7.0 (说写6.5)",
         ieltsDetail: "结构化博士院硬性标准：总分 7.0，口语与写作 ≥ 6.5",
         track: "gold", trackLabel: "黄金交集", majors: ["点云与建筑重建", "3D视觉与大模型"],
-        dept: "DM3L / EcoVision Lab（ETH 生态圈）", advisors: "Prof. Jan Dirk Wegner", email: "jan.dirk.wegner@uzh.ch",
+        dept: "DM3L / EcoVision Lab（ETH 生态圈）",
+        phdProgram: "PhD in Data Science（UZH Graduate School in Data Science 数据科学博士）",
+        advisors: "Prof. Jan Dirk Wegner", email: "jan.dirk.wegner@uzh.ch",
         connection: "原 ETH 摄影测量出身，刚发 Point2Building（ALS 点云生成式建筑网格重建）与 LitePT，ELLIS 导师",
         focus: "自回归生成式 ALS 点云建筑重建、轻量高效点云 Transformer、GeoAI",
         fundingName: "ELLIS PhD Program + 瑞士全薪雇员制",
@@ -1200,7 +1090,9 @@
         qs: 142, qsLabel: "#=142", ieltsTier: "7.0", ieltsShort: "硬卡 7.0 (6.5)",
         ieltsDetail: "研究生院硬性总分 7.0（听/读/说 ≥ 6.5，写 ≥ 5.5）",
         track: "open", trackLabel: "公开明牌", majors: ["数字孪生与BIM", "点云与建筑重建", "3D视觉与大模型"],
-        dept: "土木与环境工程系 (RICAL Lab) / 计算机学院", advisors: "Prof. Yong Kwon Cho / Prof. Frank Dellaert", email: "",
+        dept: "土木与环境工程系 (RICAL Lab) / 计算机学院",
+        phdProgram: "PhD in Civil Engineering（Cho）；PhD in Robotics / Computer Science（Dellaert）",
+        advisors: "Prof. Yong Kwon Cho / Prof. Frank Dellaert", email: "",
         connection: "美国工科前五，Yong Kwon Cho 主攻激光点云建筑/基础设施自动三维建模，与你极度贴合",
         focus: "机器人与激光点云自动建筑三维重建、基础设施数字孪生、3D 建图",
         fundingName: "美国工科全额 GRA / GTA 资助",
@@ -1218,7 +1110,7 @@
     const STATUS_KEY = "kuihao_local_qs200_status_v1";
     const THEME_KEY = "kuihao_local_qs200_theme_v1";
 
-    let favorites = new Set(JSON.parse(localStorage.getItem(FAV_KEY) || '["ucl","eth","tum","tudelft","imperial","purdue"]'));
+    let favorites = new Set(JSON.parse(localStorage.getItem(FAV_KEY) || '["ucl","eth","tum","ntu_cee","tudelft","imperial","purdue"]'));
     let progressMap = JSON.parse(localStorage.getItem(STATUS_KEY) || "{}");
     const savedTheme = localStorage.getItem(THEME_KEY) || "light";
     document.documentElement.setAttribute("data-theme", savedTheme);
@@ -1235,19 +1127,28 @@
       view: "cards"
     };
 
+    const countNone = SCHOOLS.filter(s => s.ieltsTier === "none").length;
+    const count65 = SCHOOLS.filter(s => s.ieltsTier === "6.5").length;
+    const count70 = SCHOOLS.filter(s => s.ieltsTier === "7.0").length;
+    const countFriendly = countNone + count65;
+    const countGold = SCHOOLS.filter(s => s.track === "gold").length;
+    const countNet = SCHOOLS.filter(s => s.track === "network").length;
+    const countOpen = SCHOOLS.filter(s => s.track === "open").length;
+    const countNetAll = countGold + countNet;
+
     const IELTS_OPTIONS = [
       { value: "all", label: "全部" },
-      { value: "friendly", label: "🟢 免雅思 + 6.5 友好 (22)" },
-      { value: "none", label: "🏅 免强制雅思 (7)" },
-      { value: "6.5", label: "🟢 仅需 6.5 (15)" },
-      { value: "7.0", label: "🔴 硬卡 ≥ 7.0 (8)" }
+      { value: "friendly", label: `🟢 免雅思 + 6.5 友好 (${countFriendly})` },
+      { value: "none", label: `🏅 免强制雅思 (${countNone})` },
+      { value: "6.5", label: `🟢 仅需 6.5 (${count65})` },
+      { value: "7.0", label: `🔴 硬卡 ≥ 7.0 (${count70})` }
     ];
     const TRACK_OPTIONS = [
-      { value: "all", label: "全部路线 (30)" },
-      { value: "network_all", label: "🌟 王老师人脉圈全部 (19)" },
-      { value: "gold", label: "🏆 黄金交集 (8)" },
-      { value: "network", label: "🤝 人脉暗坑 (11)" },
-      { value: "open", label: "🎯 公开明牌全奖 (11)" }
+      { value: "all", label: `全部路线 (${SCHOOLS.length})` },
+      { value: "network_all", label: `🌟 王老师人脉圈全部 (${countNetAll})` },
+      { value: "gold", label: `🏆 黄金交集 (${countGold})` },
+      { value: "network", label: `🤝 人脉暗坑 (${countNet})` },
+      { value: "open", label: `🎯 公开明牌全奖 (${countOpen})` }
     ];
     const REGION_OPTIONS = [
       { value: "all", label: "全部地区" },
@@ -1267,6 +1168,11 @@
     const STATUS_LIST = ["未开始", "已套磁", "已约面试", "已网申", "Offer"];
     const TRACK_ORDER = { gold: 1, network: 2, open: 3 };
     const IELTS_ORDER = { none: 1, "6.5": 2, "7.0": 3 };
+
+    document.getElementById("kpiTotal").textContent = `/ ${SCHOOLS.length} 所`;
+    document.getElementById("kpiFriendly").textContent = countFriendly;
+    document.getElementById("kpiNetwork").textContent = countNetAll;
+    document.getElementById("kpiHard7").textContent = count70;
 
     function showToast(msg) {
       const el = document.getElementById("toast");
@@ -1315,7 +1221,7 @@
         if (state.major !== "all" && !s.majors.includes(state.major)) return false;
         if (state.status !== "all" && getStatus(s.id) !== state.status) return false;
         if (q) {
-          const hay = [s.schoolEn, s.schoolCn, s.country, s.region, s.dept, s.advisors, s.email, s.connection, s.focus, s.fundingName, s.fundingAmount, s.ieltsShort, s.ieltsDetail, s.deadlineText, s.majors.join(" ")].join(" ").toLowerCase();
+          const hay = [s.schoolEn, s.schoolCn, s.country, s.region, s.dept, s.phdProgram, s.advisors, s.email, s.connection, s.focus, s.fundingName, s.fundingAmount, s.ieltsShort, s.ieltsDetail, s.deadlineText, s.majors.join(" ")].join(" ").toLowerCase();
           if (!hay.includes(q)) return false;
         }
         return true;
@@ -1360,13 +1266,13 @@
     function renderCharts() {
       const n = SCHOOLS.length;
       renderBar("chartIelts", [
-        { key: "none", label: "🏅 免强制雅思线", count: SCHOOLS.filter(s => s.ieltsTier === "none").length, color: "var(--c1)", active: state.ielts === "none" },
-        { key: "6.5", label: "🟢 仅需雅思 6.5", count: SCHOOLS.filter(s => s.ieltsTier === "6.5").length, color: "var(--c2)", active: state.ielts === "6.5" },
-        { key: "7.0", label: "🔴 硬卡雅思 ≥ 7.0", count: SCHOOLS.filter(s => s.ieltsTier === "7.0").length, color: "var(--danger)", active: state.ielts === "7.0" }
+        { key: "none", label: "🏅 免强制雅思线", count: countNone, color: "var(--c1)", active: state.ielts === "none" },
+        { key: "6.5", label: "🟢 仅需雅思 6.5", count: count65, color: "var(--c2)", active: state.ielts === "6.5" },
+        { key: "7.0", label: "🔴 硬卡雅思 ≥ 7.0", count: count70, color: "var(--danger)", active: state.ielts === "7.0" }
       ], n, k => { state.ielts = state.ielts === k ? "all" : k; render(); });
 
-      const regs = ["欧洲大陆", "美国", "英国", "加拿大", "新加坡"];
-      const cols = ["var(--c1)", "var(--c2)", "var(--c3)", "var(--c4)", "var(--c5)"];
+      const regs = ["欧洲大陆", "美国", "英国", "新加坡", "加拿大"];
+      const cols = ["var(--c1)", "var(--c2)", "var(--c3)", "var(--c5)", "var(--c4)"];
       renderBar("chartRegion", regs.map((r, i) => ({
         key: r, label: r, count: SCHOOLS.filter(s => s.region === r).length, color: cols[i], active: state.region === r
       })), n, k => { state.region = state.region === k ? "all" : k; render(); });
@@ -1379,7 +1285,7 @@
 
     function renderCards(list) {
       if (!list.length) {
-        return `<div class="panel empty-state"><h3 style="margin:0 0 6px;">没有符合当前组合条件的院校</h3><p style="margin:0;font-size:12.5px;">点击右上角「重置」或放宽筛选条件即可查看全部 30 所 QS 前 200 名校。</p></div>`;
+        return `<div class="panel empty-state"><h3 style="margin:0 0 6px;">没有符合当前组合条件的院校</h3><p style="margin:0;font-size:12.5px;">点击右上角「重置」或放宽筛选条件即可查看全部 ${SCHOOLS.length} 所 QS 前 200 名校。</p></div>`;
       }
       return `<div class="cards-grid">${list.map(s => {
         const isFav = favorites.has(s.id);
@@ -1400,6 +1306,9 @@
                 <span class="country-tag">${s.country}</span>
               </div>
               <div class="school-sub">${s.schoolCn} · ${s.dept}</div>
+              <div class="program-box">
+                <span class="program-label">🎓 申请博士专业：</span><span class="program-name">${s.phdProgram}</span>
+              </div>
               <div class="major-row">${s.majors.map(m => `<span class="badge b-muted">${m}</span>`).join("")}</div>
               <div class="advisor-box">
                 <div class="advisor-head">
@@ -1438,7 +1347,7 @@
           <table>
             <thead>
               <tr>
-                <th>收藏</th><th>QS 2027</th><th>院校与国家</th><th>路线</th><th>雅思门槛</th><th>推荐导师 & 方向</th><th>全奖与截稿</th><th>进度</th><th>直达链接</th>
+                <th>收藏</th><th>QS 2027</th><th>院校与国家</th><th>🎓 申请博士专业</th><th>路线</th><th>雅思门槛</th><th>推荐导师 & 方向</th><th>全奖与截稿</th><th>进度</th><th>直达链接</th>
               </tr>
             </thead>
             <tbody>
@@ -1449,11 +1358,12 @@
                   <tr>
                     <td><button type="button" class="fav-btn ${isFav ? "is-fav" : ""}" data-fav="${s.id}">${isFav ? "★" : "☆"}</button></td>
                     <td style="font-family:monospace;font-weight:700;white-space:nowrap;">${s.qsLabel}</td>
-                    <td style="min-width:160px;"><strong>${s.schoolEn}</strong><div class="meta-muted">${s.schoolCn} · ${s.country}</div></td>
+                    <td style="min-width:150px;"><strong>${s.schoolEn}</strong><div class="meta-muted">${s.schoolCn} · ${s.country}</div></td>
+                    <td style="min-width:190px;color:var(--primary);font-weight:600;">${s.phdProgram}</td>
                     <td><span class="badge ${trackCls(s.track)}">${trackTxt(s.track)}</span></td>
                     <td style="min-width:130px;"><span class="badge ${ieltsCls(s.ieltsTier)}">${s.ieltsShort}</span><div class="meta-muted" style="margin-top:4px;">${s.ieltsDetail}</div></td>
-                    <td style="min-width:210px;"><strong>${s.advisors}</strong><div class="meta-muted" style="margin-top:2px;">${s.focus}</div></td>
-                    <td style="min-width:190px;"><strong>${s.fundingName}</strong><div class="meta-muted">${s.fundingAmount}</div><div class="meta-muted" style="margin-top:2px;">⏰ ${s.deadlineText}</div></td>
+                    <td style="min-width:195px;"><strong>${s.advisors}</strong><div class="meta-muted" style="margin-top:2px;">${s.focus}</div></td>
+                    <td style="min-width:180px;"><strong>${s.fundingName}</strong><div class="meta-muted">${s.fundingAmount}</div><div class="meta-muted" style="margin-top:2px;">⏰ ${s.deadlineText}</div></td>
                     <td>
                       <select class="status-select" data-status-id="${s.id}">
                         ${STATUS_LIST.map(opt => `<option value="${opt}" ${st === opt ? "selected" : ""}>${opt === "Offer" ? "🎉 Offer" : opt}</option>`).join("")}
@@ -1498,6 +1408,7 @@
                     <strong>QS ${s.qsLabel} · ${s.schoolEn}</strong>
                     <span class="badge ${ieltsCls(s.ieltsTier)}">${s.ieltsShort}</span>
                   </div>
+                  <div style="color:var(--primary);font-weight:600;">🎓 ${s.phdProgram}</div>
                   <div class="meta-muted">👤 ${s.advisors}</div>
                   <div>⏰ ${s.deadlineText}</div>
                   <div class="mini-links">
@@ -1520,7 +1431,6 @@
       renderCharts();
 
       document.getElementById("kpiShown").textContent = list.length;
-      document.getElementById("favCountTop").textContent = favorites.size;
       document.getElementById("resultSummary").textContent = `当前显示 ${list.length} / ${SCHOOLS.length} 所 QS 2027 前 200 项目`;
 
       const favBtn = document.getElementById("btnFavOnly");
@@ -1592,7 +1502,7 @@
       if (!favList.length) { showToast("请先点击卡片右上角星标 ★ 收藏学校"); return; }
       const md = [
         "# 2028 Fall QS 前 200 博士重点目标清单", "",
-        ...favList.map((s, i) => `${i + 1}. **${s.schoolEn} (${s.schoolCn})** [QS ${s.qsLabel} | ${s.ieltsShort} | ${s.trackLabel} | 进度：${getStatus(s.id)}] — ${s.advisors}${s.email ? ` (${s.email})` : ""}\n   - 全奖：${s.fundingName}（${s.fundingAmount}）\n   - 截稿：${s.deadlineText}\n   - 链接：${s.links.map(l => `[${l.label}](${l.url})`).join(" · ")}`)
+        ...favList.map((s, i) => `${i + 1}. **${s.schoolEn} (${s.schoolCn})** [QS ${s.qsLabel} | ${s.ieltsShort} | ${s.trackLabel} | 进度：${getStatus(s.id)}] — ${s.advisors}${s.email ? ` (${s.email})` : ""}\n   - 申请博士专业：${s.phdProgram}\n   - 全奖：${s.fundingName}（${s.fundingAmount}）\n   - 截稿：${s.deadlineText}\n   - 链接：${s.links.map(l => `[${l.label}](${l.url})`).join(" · ")}`)
       ].join("\n");
       copyText(md, `已收藏的 ${favList.length} 所学校 Markdown 清单`);
     };
